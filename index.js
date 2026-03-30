@@ -1,1 +1,1 @@
-module.exports = require('./timezones.json');
+module.exports = require('./timezones');
